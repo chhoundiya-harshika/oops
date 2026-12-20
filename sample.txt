@@ -1,2 +1,3 @@
-Hello everyone!
-I want to explore file handlinf in python
+python is powerfull programming language:
+ it is useful for data prediction 
+ and in aiml
